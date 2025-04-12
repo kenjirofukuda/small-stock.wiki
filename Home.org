@@ -7,7 +7,7 @@ GDS viewer implementation by Pharo
 | Pharo 12  | ✕            | ◯          | ✕               | ✕                   | ◯           |
 | Pharo 11  | △deprecated  | ◯          | ✕               | ✕                   | ◯           |
 | Pharo 10  | △deprecated  | ◯          | ✕               | ✕                   | ◯           |
-| Pharo 9   | ◯            | ✕          | △deprecated     | △deprecated         | ◯           |
+| Pharo 9   | ◯            | ✕          | △deprecated     | △deprecated         | ◯ still defaultSpec          |
 | Pharo 8   | ◯            | ✕          | ◯               | ◯                   | ✕           |
 | Pharo 7   | ◯            | ✕          | ◯               | ◯                   | ✕           |
 | Pharo 6.1 | ◯            | ✕          | ◯               | ◯                   | ✕           |
