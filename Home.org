@@ -1,0 +1,14 @@
+* GdsFeel
+
+GDS viewer implementation by Pharo
+
+** Transition from Spec(1) to Spec2
+|           | MorphicModel | ModelMorph | ComposableModel | ComposablePresenter | SpPresenter |
+| Pharo 12  | ✕            | ◯          | ✕               | ✕                   | ◯           |
+| Pharo 11  | △deprecated  | ◯          | ✕               | ✕                   | ◯           |
+| Pharo 10  | △deprecated  | ◯          | ✕               | ✕                   | ◯           |
+| Pharo 9   | ◯            | ✕          | △deprecated     | △deprecated         | ◯           |
+| Pharo 8   | ◯            | ✕          | ◯               | ◯                   | ✕           |
+| Pharo 7   | ◯            | ✕          | ◯               | ◯                   | ✕           |
+| Pharo 6.1 | ◯            | ✕          | ◯               | ◯                   | ✕           |
+
